@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "app": "stockdb",
- "updated_at": "2026-12-15T14:12:09Z",
- "data_version_at": "2026-12-15T17:55:23",
+ "updated_at": "2026-12-15T15:33:16Z",
+ "data_version_at": "2026-12-15T23:32:13",
  "data_date": "2026-12-15",
- "hash": "c6a4a6125845",
- "kernel_url": "https://aka.doubaocdn.com/s/gDUPe23cRL",
- "offline_url": "https://aka.doubaocdn.com/s/BeuNwlMUJN",
- "docs_url": "https://aka.doubaocdn.com/s/9wfP5AInpz",
- "kernel_bytes": 6704311,
- "offline_pack_bytes": 16227194,
+ "hash": "7a025c4eeedf",
+ "kernel_url": "https://aka.doubaocdn.com/s/vLtAOD5lOT",
+ "offline_url": "https://aka.doubaocdn.com/s/02rnLCpzTU",
+ "docs_url": "https://aka.doubaocdn.com/s/ASUBLHEtNV",
+ "kernel_bytes": 6704418,
+ "offline_pack_bytes": 16280346,
  "counts": {
   "stocks": 5585,
   "concepts": 505,
@@ -18,6 +18,6 @@
   "rec_items": 29
  },
  "min_version_code": 48,
- "version_name": "9.11.261215",
- "publish_record": "publish_c6a4a6125845.json"
+ "version_name": "9.12.261215",
+ "publish_record": "publish_7a025c4eeedf.json"
 }
