@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "app": "stockdb",
+ "updated_at": "2026-12-15T14:12:09Z",
+ "data_version_at": "2026-12-15T17:55:23",
+ "data_date": "2026-12-15",
+ "hash": "c6a4a6125845",
+ "kernel_url": "https://aka.doubaocdn.com/s/gDUPe23cRL",
+ "offline_url": "https://aka.doubaocdn.com/s/BeuNwlMUJN",
+ "docs_url": "https://aka.doubaocdn.com/s/9wfP5AInpz",
+ "kernel_bytes": 6704311,
+ "offline_pack_bytes": 16227194,
+ "counts": {
+  "stocks": 5585,
+  "concepts": 505,
+  "reports": 1053,
+  "reports_active": 1053,
+  "rec_items": 29
+ },
+ "min_version_code": 48,
+ "version_name": "9.11.261215",
+ "publish_record": "publish_c6a4a6125845.json"
+}
